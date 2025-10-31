@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=HowToPlayButton
+comment0.text=\r\n\ Tombol\ untuk\ membuka\ HowToPlayMenu\ dari\ menu\ lain.\r\n
+comment1.params=returnTo
+comment1.target=HowToPlayButton(greenfoot.World)
+comment1.text=\r\n\ @param\ returnTo\ World\ (menu)\ yang\ memanggil\ tombol\ ini.\r\n
+comment2.params=
+comment2.target=void\ performAction()
+numComments=3

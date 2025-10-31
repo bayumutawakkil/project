@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=Button
+comment0.text=\r\n\ Kelas\ dasar\ untuk\ semua\ tombol\ di\ game.\ (v1.4)\r\n\ -\ PERUBAHAN\:\ Menambahkan\ 'updateOriginalImage()'\ untuk\ MuteButton.\r\n\ -\ Menggunakan\ 'double'\ untuk\ 'scaleFactor'\ (0.5\ \=\ 1/2,\ 0.33\ \=\ 1/3).\r\n
+comment1.params=
+comment1.target=Button()
+comment2.params=baseImageFile
+comment2.target=void\ setupImage(java.lang.String)
+comment2.text=\r\n\ Metode\ setupImage\ (Skala\ Default\ /\ 2).\r\n
+comment3.params=baseImageFile\ scaleFactor
+comment3.target=void\ setupImage(java.lang.String,\ double)
+comment3.text=\r\n\ Metode\ setupImage\ (Skala\ Kustom).\r\n\ @param\ baseImageFile\ Nama\ file\ aset.\r\n\ @param\ scaleFactor\ Faktor\ skala\ (misal\:\ 0.5\ untuk\ 1/2,\ 0.33\ untuk\ 1/3).\r\n
+comment4.params=newOriginal
+comment4.target=void\ updateOriginalImage(greenfoot.GreenfootImage)
+comment4.text=\r\n\ BARU\ (v1.4)\:\ Metode\ helper\ untuk\ MuteButton.\r\n\ Mengizinkan\ MuteButton\ memperbarui\ gambar\ 'original'\r\n\ saat\ beralih\ antara\ ON\ dan\ OFF.\r\n
+comment5.params=world
+comment5.target=void\ addedToWorld(greenfoot.World)
+comment6.params=
+comment6.target=void\ act()
+comment7.params=
+comment7.target=void\ handleHoverEffects()
+comment7.text=\r\n\ Mengelola\ efek\ skala\ saat\ mouse\ hover.\r\n
+comment8.params=
+comment8.target=void\ performAction()
+comment8.text=\r\n\ Setiap\ subclass\ Button\ harus\ menentukan\ aksi\ spesifiknya.\r\n
+comment9.params=
+comment9.target=void\ onRemove()
+numComments=10

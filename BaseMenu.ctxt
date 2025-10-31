@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=BaseMenu
+comment0.text=\r\n\ Superclass\ (Induk)\ ABSTRAK\ untuk\ semua\ World\ menu.\r\n\ Mengurus\ ukuran\ World,\ musik\ menu,\ dan\ penempatan\ BackButton.\r\n
+comment1.params=bgImageName
+comment1.target=BaseMenu(java.lang.String)
+comment1.text=\r\n\ Konstruktor\ dasar\ untuk\ semua\ menu.\r\n\ @param\ bgImageName\ Nama\ file\ gambar\ latar\ belakang\ (misal\:\ "settings_bg.png")\r\n
+comment2.params=bgImageName
+comment2.target=void\ setupBackground(java.lang.String)
+comment2.text=\r\n\ Helper\ untuk\ memuat\ dan\ menskalakan\ gambar\ latar\ belakang.\r\n
+comment3.params=returnTo
+comment3.target=void\ addBackButton(greenfoot.World)
+comment3.text=\r\n\ PERMINTAAN\ ANDA\:\r\n\ Metode\ ini\ menambahkan\ BackButton\ di\ pojok\ kanan\ bawah\r\n\ (dengan\ padding\ 80x60).\r\n
+numComments=4

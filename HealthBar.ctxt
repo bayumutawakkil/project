@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=HealthBar
+comment0.text=\r\n\ HealthBar\ adalah\ Actor\ UI\ yang\ menampilkan\ darah\ (health)\r\n\ dari\ Actor\ lain\ (Player\ atau\ Enemy).\r\n\ v1.1\:\r\n\ -\ Menambahkan\ 'owner'\ untuk\ melacak\ Player/Enemy.\r\n\ -\ Menambahkan\ getOwnerRealX/Y()\ untuk\ memperbaiki\ bug\ scrolling\ di\ BaseMap.\r\n
+comment1.params=owner\ max\ current\ width\ height\ type
+comment1.target=HealthBar(greenfoot.Actor,\ int,\ int,\ int,\ int,\ java.lang.String)
+comment1.text=\r\n\ Konstruktor\ untuk\ HealthBar\ (Diperbarui).\r\n\ @param\ owner\ Actor\ yang\ memiliki\ bilah\ darah\ ini\ (Player\ atau\ Enemy).\r\n\ @param\ max\ Max\ health.\r\n\ @param\ current\ Health\ saat\ ini.\r\n\ @param\ width\ Lebar\ bar\ (piksel).\r\n\ @param\ height\ Tinggi\ bar\ (piksel).\r\n\ @param\ type\ "player"\ atau\ "enemy"\ (untuk\ pewarnaan).\r\n
+comment2.params=currentHealth
+comment2.target=void\ update(int)
+comment2.text=\r\n\ Update\ tampilan\ HealthBar\ dengan\ nilai\ darah\ baru.\r\n\ @param\ currentHealth\ Nilai\ darah\ saat\ ini.\r\n
+comment3.params=newMax
+comment3.target=void\ setMaxHealth(int)
+comment3.text=\r\n\ Atur\ maxHealth\ baru\ (untuk\ Player\ Level\ Up).\r\n
+comment4.params=
+comment4.target=void\ act()
+comment5.params=
+comment5.target=int\ getOwnerRealX()
+comment5.text=\r\n\ Mengembalikan\ posisi\ X\ 'nyata'\ (RealX)\ dari\ pemilik\ bilah\ darah\ ini.\r\n\ Dipanggil\ oleh\ BaseMap\ untuk\ scrolling.\r\n
+comment6.params=
+comment6.target=int\ getOwnerRealY()
+comment6.text=\r\n\ Mengembalikan\ posisi\ Y\ 'nyata'\ (RealY)\ dari\ pemilik\ bilah\ darah\ ini.\r\n\ Dipanggil\ oleh\ BaseMap\ untuk\ scrolling.\r\n
+numComments=7

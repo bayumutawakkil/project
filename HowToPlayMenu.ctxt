@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=HowToPlayMenu
+comment0.text=\r\n\ World\ Menu\ "Cara\ Bermain"\ (v1.0).\r\n\ Mewarisi\ BaseMenu\ untuk\ konsistensi.\r\n
+comment1.params=returnTo
+comment1.target=HowToPlayMenu(greenfoot.World)
+comment1.text=\r\n\ @param\ returnTo\ World\ (halaman)\ sebelumnya\ yang\ memanggil\ menu\ ini.\r\n
+numComments=2

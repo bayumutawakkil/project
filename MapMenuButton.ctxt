@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=MapMenuButton
+comment0.text=\r\n\ Tombol\ generik\ yang\ hanya\ mengarah\ kembali\ ke\ MapMenu.\r\n\ Digunakan\ oleh\ LevelCompleteMenu.\r\n
+comment1.params=text
+comment1.target=MapMenuButton(java.lang.String)
+comment1.text=\r\n\ Membuat\ tombol\ menggunakan\ Teks.\r\n
+comment2.params=
+comment2.target=void\ performAction()
+comment2.text=\r\n\ Aksi\ yang\ dilakukan\ saat\ tombol\ diklik.\r\n
+numComments=3

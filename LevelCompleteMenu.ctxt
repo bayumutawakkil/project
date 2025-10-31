@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=LevelCompleteMenu
+comment0.text=\r\n\ World\ (Menu)\ baru\ yang\ muncul\ saat\ level\ selesai.\r\n\ v1.6\ -\ Extends\ BaseMenu.\ Menggunakan\ helper\ statis\ untuk\ BG\ dinamis.\r\n
+comment1.params=
+comment1.target=java.lang.String\ getBackgroundAsset()
+comment1.text=\r\n\ Helper\ statis\ untuk\ menentukan\ BG\ sebelum\ memanggil\ super()\r\n
+comment2.params=
+comment2.target=LevelCompleteMenu()
+numComments=3

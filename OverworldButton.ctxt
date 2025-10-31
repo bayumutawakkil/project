@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=OverworldButton
+comment0.text=\r\n\ Tombol\ untuk\ memilih\ Peta\ Overworld.\ (v1.3\ -\ FIXED)\r\n\ -\ Memperbaiki\ error\ "cannot\ find\ symbol"\r\n\ -\ Menggunakan\ setupImage()\ dengan\ nama\ file\ yang\ benar.\r\n
+comment1.params=
+comment1.target=OverworldButton()
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ PERBAIKAN\ (v1.1)\:\r\n\ Metode\ act()\ ini\ menimpa\ metode\ act()\ dari\ kelas\ Button.\r\n
+comment3.params=
+comment3.target=void\ performAction()
+numComments=4

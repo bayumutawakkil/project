@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=MuteButton
+comment0.text=\r\n\ Tombol\ Mute\ (v1.1\ -\ FIXED)\r\n\ -\ PERBAIKAN\:\ Memperbaiki\ bug\ "incompatible\ types"\ (String\ vs\ GreenfootImage).\r\n\ -\ Konstruktor\ sekarang\ men-skalakan\ gambar\ secara\ manual.\r\n\ -\ Memanggil\ 'updateOriginalImage()'\ untuk\ memperbaiki\ bug\ hover.\r\n
+comment1.params=
+comment1.target=MuteButton()
+comment2.params=
+comment2.target=void\ performAction()
+comment2.text=\r\n\ Aksi\ yang\ dilakukan\ saat\ diklik\:\r\n\ Membalik\ status\ mute\ dan\ mengganti\ gambar.\r\n
+comment3.params=
+comment3.target=void\ updateImage()
+comment3.text=\r\n\ Memeriksa\ status\ MusicManager\ dan\ mengatur\ gambar\ yang\ sesuai.\r\n
+comment4.params=
+comment4.target=void\ act()
+comment4.text=\r\n\ Override\ act()\ untuk\ mengaktifkan\ efek\ hover\ (opsional).\r\n\ Hapus\ metode\ ini\ jika\ Anda\ TIDAK\ ingin\ tombol\ mute\ punya\ efek\ hover.\r\n
+numComments=5

@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Level1Button
+comment0.text=\r\n\ Tombol\ Level\ 1\ (v1.6\ -\ FIXED).\r\n\ -\ PERBAIKAN\:\ Sekarang\ meng-override\ performAction()\ untuk\ mengatur\r\n\ GameData.currentLevelActive\ dengan\ benar.\r\n
+comment1.params=internalLevelId
+comment1.target=boolean\ checkIfLocked(int)
+comment1.text=\r\n\ Helper\ statis\ untuk\ mengecek\ status\ 'lock'\ SEBELUM\ konstruktor\ super\ dipanggil.\r\n
+comment2.params=internalLevelId\ destination
+comment2.target=Level1Button(int,\ greenfoot.World)
+comment2.text=\r\n\ @param\ internalLevelId\ ID\ level\ di\ GameData\ (misal\ 1\ untuk\ Lvl1\ Dungeon)\r\n\ @param\ destination\ World\ yang\ dituju\ (misal\ new\ Dungeon_1())\r\n
+comment3.params=
+comment3.target=void\ performAction()
+comment3.text=\r\n\ PERBAIKAN\:\ Override\ performAction()\ dari\ LevelButton\ (induk).\r\n\ Kita\ tambahkan\ 1\ baris\ logika\:\ mengatur\ level\ aktif.\r\n
+numComments=4

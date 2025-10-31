@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=GameData
+comment0.text=\r\n\ Game\ Data\ (v1.8\ -\ Critical\ Fix)\r\n\ -\ PERBAIKAN\:\ loadCheckpoint()\ sekarang\ juga\ me-reset\ playerExp.\r\n
+comment1.params=
+comment1.target=GameData()
+comment2.params=
+comment2.target=void\ resetToDefault()
+comment2.text=\r\n\ Reset\ penuh,\ kembali\ ke\ awal\ permainan.\r\n
+comment3.params=
+comment3.target=void\ saveCheckpoint()
+comment3.text=\r\n\ Menyimpan\ status\ Player\ saat\ ini\ sebagai\ checkpoint.\r\n\ Dipanggil\ sebelum\ memasuki\ level\ baru.\r\n
+comment4.params=
+comment4.target=void\ loadCheckpoint()
+comment4.text=\r\n\ Mengembalikan\ status\ Player\ ke\ checkpoint\ terakhir\ (saat\ mati).\r\n
+comment5.params=levelId
+comment5.target=greenfoot.World\ getWorldById(int)
+comment5.text=\r\n\ Mengembalikan\ World\ baru\ berdasarkan\ ID\ level\ internal.\r\n\ Dibutuhkan\ oleh\ LevelCompleteMenu.\r\n
+numComments=6

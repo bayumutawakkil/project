@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=ExpBar
+comment0.text=\r\n\ ExpBar\ (v1.0)\r\n\ Menampilkan\ bar\ EXP\ (Experience)\ di\ bawah\ HealthBar.\r\n\ Dikelola\ oleh\ Player\ dan\ digeser\ (scroll)\ oleh\ BaseMap.\r\n
+comment1.params=owner\ max\ current\ width\ height
+comment1.target=ExpBar(greenfoot.Actor,\ int,\ int,\ int,\ int)
+comment1.text=\r\n\ @param\ owner\ Actor\ yang\ memiliki\ bilah\ ini\ (Player)\r\n\ @param\ max\ Max\ EXP\ (expToNextLevel)\r\n\ @param\ current\ EXP\ saat\ ini\r\n\ @param\ width\ Lebar\ bar\r\n\ @param\ height\ Tinggi\ bar\r\n
+comment2.params=current\ max
+comment2.target=void\ update(int,\ int)
+comment2.text=\r\n\ Update\ tampilan\ ExpBar\ dengan\ nilai\ baru.\r\n\ @param\ current\ Exp\ saat\ ini\r\n\ @param\ max\ Exp\ max\ (expToNextLevel)\r\n
+comment3.params=
+comment3.target=int\ getOwnerRealX()
+comment4.params=
+comment4.target=int\ getOwnerRealY()
+numComments=5

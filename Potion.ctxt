@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Potion
+comment0.text=\r\n\ Potion\ (v1.0)\r\n\ Actor\ sederhana\ yang\ bisa\ diambil\ Player\ untuk\ memulihkan\ HP.\r\n\ Memiliki\ realX/Y\ agar\ bisa\ di-scroll\ oleh\ BaseMap.\r\n
+comment1.params=
+comment1.target=Potion()
+comment2.params=
+comment2.target=int\ getHealAmount()
+comment3.params=
+comment3.target=int\ getRealX()
+comment4.params=
+comment4.target=int\ getRealY()
+comment5.params=x\ y
+comment5.target=void\ setRealPosition(int,\ int)
+numComments=6

@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=NextLevelButton
+comment0.text=\r\n\ Next\ Level\ Button\ (v1.5\ -\ Safer\ Transition)\r\n\ Tombol\ ini\ menangani\ logika\ kompleks\ untuk\ berpindah\ ke\ level\ berikutnya,\r\n\ atau\ kembali\ ke\ MapMenu\ jika\ itu\ adalah\ level\ terakhir\ dari\ sebuah\ map.\r\n\ *\ v1.5\:\ Menambahkan\ try-catch\ untuk\ mencegah\ crash\ jika\ World\ berikutnya\r\n\ (misal,\ Dungeon_2)\ gagal\ dimuat\ (misal,\ karena\ aset\ hilang),\r\n\ dan\ kembali\ ke\ MapMenu\ sebagai\ fallback.\r\n
+comment1.params=isLastLevelOfMap
+comment1.target=NextLevelButton(boolean)
+comment1.text=\r\n\ @param\ isLastLevelOfMap\ true\ jika\ level\ yang\ baru\ saja\ selesai\ adalah\ level\ terakhir\ di\ map\r\n
+comment2.params=
+comment2.target=void\ performAction()
+comment2.text=\r\n\ Aksi\ yang\ dilakukan\ saat\ tombol\ diklik.\r\n
+numComments=3

@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Foreground
+comment0.text=\r\n\ Aktor\ ini\ adalah\ lapisan\ 'Latar\ Depan'\ (Foreground).\r\n\ v1.2\:\ Menambahkan\ realX/Y\ dan\ getter/setter\r\n\ agar\ posisinya\ bisa\ tetap\ (fixed)\ dan\ di-scroll\ oleh\ BaseMap.\r\n
+comment1.params=mapWidthTiles\ mapHeightTiles\ scale\ topLayerAsset
+comment1.target=Foreground(int,\ int,\ int,\ java.lang.String)
+comment1.text=\r\n\ @param\ mapWidthTiles\ Lebar\ peta\ (dalam\ ubin)\r\n\ @param\ mapHeightTiles\ Tinggi\ peta\ (dalam\ ubin)\r\n\ @param\ scale\ Faktor\ skala\ (misal\:\ 2)\r\n\ @param\ topLayerAsset\ Nama\ file\ untuk\ lapisan\ atas\ (misal\:\ "objects_top_1.png")\r\n
+comment2.params=
+comment2.target=int\ getRealX()
+comment3.params=
+comment3.target=int\ getRealY()
+comment4.params=x\ y
+comment4.target=void\ setRealPosition(int,\ int)
+numComments=5

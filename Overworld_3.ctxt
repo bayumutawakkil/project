@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=Overworld_3
+comment0.text=\r\n\ Overworld\ Level\ 3\ (v1.4\ -\ Refactored).\r\n\ -\ Konsisten\ dengan\ arsitektur\ BaseMap\ (v1.8).\r\n
+comment1.params=
+comment1.target=Overworld_3()
+comment2.params=
+comment2.target=void\ setupPlayer()
+comment3.params=
+comment3.target=void\ spawnEnemies()
+comment3.text=\r\n\ Implementasi\ spesifik\ untuk\ Level\ 6\r\n
+comment4.params=
+comment4.target=void\ spawnPotions()
+comment4.text=\r\n\ Implementasi\ spesifik\ untuk\ Level\ 6\r\n
+comment5.params=
+comment5.target=java.lang.String\ getCollisionCsvFile()
+comment6.params=
+comment6.target=void\ loadLayers()
+numComments=7

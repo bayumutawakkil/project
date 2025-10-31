@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=MusicManager
+comment0.text=\r\n\ MusicManager\ (v1.1\ -\ Mute\ Support)\r\n\ Kelas\ statis\ untuk\ mengelola\ musik\ latar\ di\ seluruh\ game.\r\n\ -\ BARU\:\ Menambahkan\ boolean\ 'isMuted'\r\n\ -\ BARU\:\ Menambahkan\ metode\ 'toggleMute()'\r\n\ -\ 'playMusic'\ sekarang\ memeriksa\ 'isMuted'\r\n
+comment1.params=filename\ loop
+comment1.target=void\ playMusic(java.lang.String,\ boolean)
+comment1.text=\r\n\ Memutar\ file\ musik.\ Jika\ musik\ yang\ diminta\ sudah\ diputar,\r\n\ metode\ ini\ tidak\ akan\ melakukan\ apa-apa.\r\n\ Jika\ musik\ baru\ diminta,\ musik\ lama\ akan\ dihentikan.\r\n\r\n\ @param\ filename\ Nama\ file\ (misal\:\ "Main.mp3")\r\n\ @param\ loop\ Apakah\ musik\ harus\ diulang\r\n
+comment2.params=
+comment2.target=void\ stopMusic()
+comment2.text=\r\n\ Menghentikan\ musik\ yang\ sedang\ diputar.\r\n
+comment3.params=
+comment3.target=void\ toggleMute()
+comment3.text=\r\n\ Membalik\ status\ mute\ (bisukan/nyalakan)\r\n\ Dipanggil\ oleh\ MuteButton.\r\n
+numComments=4

@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=MapMenu
+comment0.text=\r\n\ Map\ Menu\ (v1.3\ -\ Extends\ BaseMenu).\r\n\ -\ Sekarang\ extends\ BaseMenu\ (lebih\ bersih).\r\n\ -\ Mendapat\ BackButton\ otomatis.\r\n
+comment1.params=
+comment1.target=MapMenu()
+numComments=2

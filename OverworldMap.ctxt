@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=OverworldMap
+comment0.text=\r\n\ OverworldMap\ (v1.0).\r\n\ Kelas\ Induk\ Abstrak\ untuk\ SEMUA\ level\ Overworld.\r\n\ Tugas\ utamanya\ adalah\ memutar\ musik\ tema\ Overworld.\r\n
+comment1.params=mapWidth\ mapHeight
+comment1.target=OverworldMap(int,\ int)
+comment1.text=\r\n\ Konstruktor\ untuk\ Induk\ OverworldMap.\r\n
+numComments=2

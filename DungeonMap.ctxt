@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=DungeonMap
+comment0.text=\r\n\ Kelas\ induk\ abstrak\ untuk\ SEMUA\ level\ Dungeon.\r\n\ Tugas\ utamanya\ adalah\ memutar\ musik\ Dungeon.\r\n
+comment1.params=mapWidth\ mapHeight
+comment1.target=DungeonMap(int,\ int)
+numComments=2

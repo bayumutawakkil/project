@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=LevelButton
+comment0.text=\r\n\ Tombol\ Level\ (v1.7\ -\ FIXED).\r\n\ -\ PERBAIKAN\:\ Menghapus\ panggilan\ super.addedToWorld()\ dari\ konstruktor.\r\n\ -\ Logika\ scaling\ (/2)\ tetap\ di\ sini.\r\n\ -\ Induk\ untuk\ tombol\ yang\ memuat\ gambar\ ("level1.png",\ dll.)\r\n\ -\ Menangani\ logika\ 'terkunci'\ dan\ 'hover'\ secara\ otomatis.\r\n
+comment1.params=baseImageFile\ isLocked\ destination
+comment1.target=LevelButton(java.lang.String,\ boolean,\ greenfoot.World)
+comment1.text=\r\n\ Konstruktor\ baru\ menggunakan\ file\ gambar.\r\n
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ performAction()
+comment3.text=\r\n\ Aksi\ yang\ dilakukan\ saat\ tombol\ diklik\ (dari\ parent\ Button).\r\n
+numComments=4

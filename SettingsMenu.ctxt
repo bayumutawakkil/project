@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=SettingsMenu
+comment0.text=\r\n\ World\ Menu\ Pengaturan\ (v1.4\ -\ Added\ Mute\ Button).\r\n\ -\ MEWARISI\ BaseMenu\ (lebih\ bersih).\r\n\ -\ BARU\:\ Menambahkan\ MuteButton.\r\n
+comment1.params=returnTo
+comment1.target=SettingsMenu(greenfoot.World)
+comment1.text=\r\n\ @param\ returnTo\ World\ (halaman)\ sebelumnya\ yang\ memanggil\ menu\ ini.\r\n
+numComments=2

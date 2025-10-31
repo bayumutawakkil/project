@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=LevelMenu
+comment0.text=\r\n\ Level\ Menu\ (v2.9\ -\ Extends\ BaseMenu).\r\n\ -\ Sekarang\ extends\ BaseMenu\ (lebih\ bersih).\r\n\ -\ Mendapat\ BackButton\ otomatis.\r\n
+comment1.params=mapType
+comment1.target=LevelMenu(java.lang.String)
+comment1.text=\r\n\ @param\ mapType\ "DUNGEON"\ atau\ "OVERWORLD"\r\n
+numComments=2
